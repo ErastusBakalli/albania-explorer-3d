@@ -1,0 +1,27 @@
+.tourist-assistant { margin: 18px 0; padding: clamp(15px, 3vw, 27px); border: 1px solid #bfcdc1; border-radius: 15px; background: #ebf0e7; color: #1c3b30; }
+.tourist-assistant-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 15px; }
+.tourist-assistant-heading h2 { margin: 0; font-size: clamp(28px, 4vw, 39px); }
+.tourist-assistant-heading p { margin: 4px 0 0; }
+.tourist-assistant-icon { display: grid; place-items: center; flex: 0 0 44px; height: 44px; border-radius: 12px; background: #234737; color: #fff8e8; }
+.tourist-assistant label { display: block; margin-bottom: 5px; font-weight: 600; }
+.tourist-assistant-input { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 9px; }
+.tourist-assistant-input textarea { box-sizing: border-box; width: 100%; min-height: 65px; padding: 10px 13px; border: 1px solid #8ba595; border-radius: 9px; background: #fffdf6; color: inherit; resize: vertical; font: inherit; }
+.tourist-assistant-prompts, .tourist-assistant-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.tourist-assistant-result { margin-top: 17px; }
+.tourist-assistant-summary { padding: 12px 14px; border-radius: 10px; background: #dce8dc; }
+.tourist-assistant-summary h3 { display: inline; margin-right: 10px; font-size: 18px; }
+.tourist-assistant-summary span, .tourist-assistant-hint { font-size: 13px; color: #315549; }
+.tourist-assistant-summary p { margin: 6px 0 0; }
+.tourist-assistant-places { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.tourist-assistant-places article { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border-radius: 10px; background: #fffdf5; border: 1px solid #bfcdc1; }
+.tourist-assistant-places article img { display: block; width: 100%; height: 112px; object-fit: cover; background: #cad8ca; }
+.tourist-assistant-places article div { display: flex; flex-direction: column; align-items: flex-start; flex: 1; padding: 11px; }
+.tourist-assistant-places article span { display: flex; gap: 3px; align-items: center; font-size: 12px; }
+.tourist-assistant-places article h4 { font-size: 17px; margin: 6px 0 0; }
+.tourist-assistant-places article p, .tourist-assistant-places article small { font-size: 13px; margin: 5px 0 7px; }
+.tourist-assistant-places article button { margin-top: auto; }
+@media (max-width: 650px) {
+  .tourist-assistant-places { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tourist-assistant-input { grid-template-columns: 1fr; }
+  .tourist-assistant-input button { justify-self: end; }
+}

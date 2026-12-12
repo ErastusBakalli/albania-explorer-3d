@@ -1,0 +1,253 @@
+﻿.tirana-guide {
+  --city-bg: #f6f5ef;
+  --city-ink: #202d25;
+  --city-green: #244234;
+  --city-muted: #52615a;
+  --city-line: #dfdfd4;
+  background: var(--city-bg);
+  color: var(--city-ink);
+  min-height: 100dvh;
+  padding-bottom: 52px;
+}
+.tirana-guide button:focus-visible, .tirana-guide a:focus-visible, .tirana-guide summary:focus-visible { outline-color: #a26732; }
+.tirana-shell { width: min(1184px, calc(100% - 72px)); margin-inline: auto; }
+.tirana-header { border-bottom: 1px solid #dedfd2; background: #fbfaf6; }
+.tirana-header-inner, .tirana-header nav { display: flex; align-items: center; justify-content: space-between; gap: 17px; }
+.tirana-header-inner { min-height: 73px; }
+.tirana-brand, .tirana-day-button, .tirana-explore { display: inline-flex; align-items: center; gap: 8px; font-weight: 750; }
+.tirana-brand { border: 0; background: transparent; padding: 0; font-size: 17px; letter-spacing: -.035em; }
+.tirana-brand b { color: #956132; }
+.tirana-brand-icon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: #244234; color: #f5d4a4; }
+.tirana-explore { color: #41564b; text-decoration: none; font-size: 13px; }
+.tirana-explore:hover { text-decoration: underline; }
+.tirana-day-button, .tirana-primary {
+  background: #244234; color: #fff9e9; border: 1px solid #244234; border-radius: 9px;
+  font-size: 13px; font-weight: 750; min-height: 40px; padding: 0 11px;
+}
+.tirana-day-button:hover, .tirana-primary:hover { background: #365847; }
+.tirana-count { display: grid; place-items: center; min-width: 21px; height: 21px; padding-inline: 4px; border-radius: 30px; background: #f1d7ab; color: #25392f; font-size: 11px; }
+.tirana-main { padding-top: 23px; }
+.tirana-hero { overflow: hidden; position: relative; isolation: isolate; min-height: clamp(284px, 25vw, 350px); display: flex; align-items: center; border-radius: 21px; background: #223b32; color: #fff7e8; }
+.tirana-hero img, .tirana-hero::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.tirana-hero img { object-fit: cover; object-position: center 48%; }
+.tirana-hero::after { content: ''; background: linear-gradient(90deg, #152e25f5 0%, #1b3025cf 38%, #11251b35 78%), linear-gradient(0deg, #1c30277d, transparent 45%); }
+.tirana-hero-content { padding: 30px clamp(22px, 5vw, 68px); max-width: 805px; }
+.tirana-locator { display: flex; align-items: center; gap: 7px; margin: 0 0 11px; color: #f9d8ac; font-size: 11px; letter-spacing: .17em; font-weight: 750; }
+.tirana-hero h2 { margin: 0; font: 400 clamp(54px, 6.4vw, 88px) / .94 var(--serif); letter-spacing: -.025em; }
+.tirana-hero h2 em { color: #f6d5a7; font-weight: 400; }
+.tirana-hero h2 + p { margin: 16px 0 0; max-width: 385px; color: #f5f0dd; font-size: 15px; line-height: 1.45; }
+.tirana-hero-credit { position: absolute; bottom: 7px; right: 11px; color: #fff6e9; background: #172d25b5; border-radius: 4px; padding: 3px 5px; font-size: 9px; text-decoration: none; }
+.tirana-categories { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 16px 0 24px; }
+.tirana-categories button { display: grid; grid-template-columns: 43px minmax(0,1fr) 16px; align-items: center; gap: 10px; min-height: 67px; border: 1px solid var(--city-line); border-radius: 11px; text-align: start; padding: 8px 12px; background: #fcfbf7; }
+.tirana-categories button:hover, .tirana-categories button[aria-pressed='true'] { border-color: #90a695; background: #ebf0e7; }
+.tirana-category-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 8px; background: #e4ece0; color: #345647; }
+.tirana-category-icon.food { background: #f4e7d4; color: #90582f; }
+.tirana-category-icon.experiences { background: #e6efe7; color: #275d46; }
+.tirana-category-icon.nightlife { background: #e9e7f0; color: #51466c; }
+.tirana-categories strong, .tirana-categories small { display: block; }
+.tirana-categories strong { font-size: 14px; }
+.tirana-categories small { margin-top: 2px; color: var(--city-muted); font-size: 11px; }
+.tirana-category-arrow { color: #59816a; }
+.tirana-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.tirana-directory { display: flex; gap: 12px; align-items: center; margin-bottom: 15px; }
+.tirana-directory-search { background: #fcfbf6; border: 1px solid var(--city-line); border-radius: 10px; display: flex; align-items: center; gap: 8px; color: #485950; padding: 0 11px; width: min(100%, 360px); }
+.tirana-directory-search svg { flex: none; }
+.tirana-directory-search:focus-within { outline: 2px solid #416c53; outline-offset: 2px; }
+.tirana-directory-search input { border: 0; outline: 0; min-width: 0; width: 100%; color: inherit; background: transparent; padding: 0; font: inherit; font-size: 16px; min-height: 42px; }
+.tirana-directory-count { color: #485950; font-size: 13px; white-space: nowrap; }
+.tirana-directory-more { margin-top: 18px; }
+.tirana-empty button + button { margin-left: 8px; }
+.tirana-section-heading h2, .tirana-place h1, .tirana-day h1 { font: 400 clamp(36px, 4vw, 54px) / .98 var(--serif); margin: 0; }
+.tirana-times { display: inline-flex; align-items: center; gap: 3px; padding: 3px; border: 1px solid var(--city-line); border-radius: 10px; background: #efeee7; }
+.tirana-times button { display: inline-flex; align-items: center; gap: 5px; border: 1px solid transparent; border-radius: 7px; padding: 5px 9px; color: #485950; background: transparent; font-size: 12px; font-weight: 750; min-height: 31px; }
+.tirana-times button[aria-pressed='true'] { border-color: #dce1d6; background: #fcfbf5; color: #213f30; box-shadow: 0 1px 3px #26342916; }
+.tirana-filter-note { margin: -2px 0 12px; color: var(--city-muted); font-size: 13px; }
+.tirana-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 15px; }
+.tirana-card { min-width: 0; }
+.tirana-card-link { display: flex; flex-direction: column; width: 100%; height: 100%; padding: 0; overflow: hidden; border: 1px solid var(--city-line); border-radius: 13px; background: #fdfcf8; color: inherit; text-decoration: none; text-align: start; box-shadow: 0 4px 12px #33382208; }
+.tirana-card-link:hover { border-color: #94ac9b; }
+.tirana-card-image { width: 100%; height: clamp(160px, 18vw, 235px); position: relative; background: #33483d; }
+.tirana-card-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tirana-card-image img[hidden] { display: none; }
+.tirana-card-tag, .tirana-photo-caption { position: absolute; padding: 4px 7px; border-radius: 5px; background: #f8f6eb; color: #2c4337; font-size: 10px; font-weight: 750; }
+.tirana-card-tag { top: 9px; left: 9px; }
+.tirana-photo-caption { bottom: 6px; right: 6px; background: #263a32ed; color: #fffaf0; font-size: 9px; }
+.tirana-card-photo-count { position: absolute; bottom: 8px; right: 8px; display: inline-flex; align-items: center; gap: 5px; padding: 4px 7px; background: #172a23eb; color: #fffaf0; border: 1px solid #fffaf044; border-radius: 6px; font-size: 11px; font-weight: 750; }
+.tirana-card-video { left: 8px; right: auto; }
+.tirana-photo-caption:has(+ .tirana-card-photo-count) { bottom: 37px; }
+.tirana-card-copy { display: flex; flex-direction: column; align-items: flex-start; flex: 1; padding: 11px 13px 12px; }
+.tirana-card-meta, .tirana-card-meta span { display: flex; align-items: center; gap: 4px; }
+.tirana-card-meta { flex-wrap: wrap; gap: 7px; color: #5a685f; font-weight: 700; font-size: 11px; }
+.tirana-open { border-radius: 12px; background: #e4eee3; color: #246345; padding: 2px 6px; white-space: nowrap; }
+.tirana-open i { width: 6px; height: 6px; border-radius: 50%; background: #327b53; }
+.tirana-check { border-radius: 12px; background: #f6ecd8; color: #664f2e; padding: 2px 6px; white-space: nowrap; }
+.tirana-card h3 { font: 400 29px/.99 var(--serif); margin: 6px 0; }
+.tirana-card p { margin: 0 0 10px; font-size: 13px; line-height: 1.42; color: #4b5b52; }
+.tirana-view-label { display: inline-flex; align-items: center; gap: 4px; color: #28573f; margin-top: auto; font-size: 12px; font-weight: 750; }
+.tirana-back { display: inline-flex; align-items: center; gap: 6px; padding: 6px 0; margin-bottom: 12px; border: 0; background: transparent; color: #335646; font-weight: 750; }
+.tirana-place-layout, .tirana-day-layout { display: grid; grid-template-columns: minmax(0,1.72fr) minmax(0,1fr); gap: 16px; align-items: start; }
+.tirana-map-aside, .tirana-day-list, .tirana-empty { background: #fcfbf6; border: 1px solid var(--city-line); border-radius: 13px; overflow: hidden; }
+.tirana-place h1 { margin: 7px 0; }
+.tirana-lead { color: #49594e; font-size: 15px; line-height: 1.44; margin: 8px 0 13px; }
+.tirana-place-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.tirana-primary, .tirana-outline { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+.tirana-outline { min-height: 40px; padding: 0 9px; border: 1px solid #a9b5a7; border-radius: 8px; color: #2c503e; background: #f9f9f2; font-size: 12px; font-weight: 750; }
+.tirana-outline:hover { background: #e7efe4; }
+.tirana-tonight { margin-top: 15px; padding: 10px 12px; border: 1px solid #e1d8bf; border-radius: 9px; background: #f6efdf; color: #4e432e; }
+.tirana-tonight h2, .tirana-map-aside h2 { display: flex; align-items: center; gap: 6px; font-size: 16px; margin: 0; }
+.tirana-tonight p { margin: 5px 0 0; font-size: 13px; }
+.tirana-tonight .tirana-evening-date { font-size: 11px; font-weight: 700; }
+.tirana-facts { margin: 13px 0; }
+.tirana-facts div { display: grid; grid-template-columns: 106px 1fr; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--city-line); font-size: 13px; line-height: 1.42; }
+.tirana-facts dt { font-weight: 750; }
+.tirana-facts dd { margin: 0; color: #4b5b52; }
+.tirana-facts dd span { display: block; }
+.tirana-facts a { color: #32634d; white-space: nowrap; }
+.tirana-sources { color: var(--city-muted); font-size: 12px; }
+.tirana-sources summary { cursor: pointer; }
+.tirana-sources ul { margin-bottom: 0; padding-left: 18px; }
+.tirana-map-aside { padding: 12px; }
+.tirana-map-aside p { margin: 7px 0 10px; color: var(--city-muted); font-size: 13px; }
+.tirana-map-frame { overflow: hidden; border-radius: 8px; margin-top: 8px; }
+.tirana-map-canvas { position: relative; height: clamp(180px, 23vw, 280px); background: #e4ebdf; }
+.tirana-map-aside .tirana-map-credits { margin: 5px 0 0; font-size: 10px; }
+.tirana-map-pin, .tirana-stop-number { display: grid; place-items: center; min-width: 26px; height: 26px; border-radius: 50%; background: #285541; color: #fff5df; font-size: 12px; font-weight: 800; }
+.tirana-map-pin { border: 2px solid #fff5df; box-shadow: 0 2px 8px #132a2699; }
+.tirana-day h1 { margin: 5px 0 17px; }
+.tirana-day-list { list-style: none; margin: 0; padding: 0; }
+.tirana-day-list li { display: grid; grid-template-columns: 26px minmax(0,1fr) 29px; align-items: start; gap: 9px; padding: 12px; border-bottom: 1px solid var(--city-line); }
+.tirana-day-list li:last-child { border: 0; }
+.tirana-day-list small { color: var(--city-muted); font-weight: 750; font-size: 11px; }
+.tirana-stop-title { display: block; padding: 1px 0 3px; color: var(--city-ink); text-decoration: none; text-align: start; font: 400 26px / 1 var(--serif); }
+.tirana-stop-title:hover { text-decoration: underline; }
+.tirana-day-list a:not(.tirana-stop-title) { display: inline-flex; align-items: center; gap: 5px; color: #2b5d45; font-size: 12px; font-weight: 750; }
+.tirana-remove { display: grid; place-items: center; width: 29px; height: 29px; border: 1px solid var(--city-line); border-radius: 6px; background: transparent; }
+.tirana-remove:hover { background: #f2e7dd; }
+.tirana-empty { padding: 22px; text-align: center; }
+.tirana-empty > svg { color: #628474; }
+.tirana-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (max-width: 740px) {
+  .tirana-shell { width: calc(100% - 28px); }
+  .tirana-header-inner { min-height: 58px; gap: 6px; }
+  .tirana-header nav { gap: 8px; }
+  .tirana-brand { font-size: 14px; gap: 5px; }
+  .tirana-brand-icon { width: 31px; height: 31px; }
+  .tirana-day-button { gap: 4px; min-height: 36px; padding: 0 7px; }
+  .tirana-explore span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tirana-main { padding-top: 12px; }
+  .tirana-hero { min-height: 260px; border-radius: 14px; }
+  .tirana-hero h2 { font-size: clamp(44px, 10vw, 66px); }
+  .tirana-hero-content { padding: 22px; }
+  .tirana-hero h2 + p { font-size: 13px; margin-top: 10px; }
+  .tirana-hero::after { background: linear-gradient(90deg,#152e25ec 1%,#172e25aa 58%,#14291e65 100%); }
+  .tirana-categories { gap: 5px; margin: 11px 0 17px; }
+  .tirana-categories button { display: flex; flex-direction: column; justify-content: center; gap: 3px; min-height: 61px; padding: 5px 2px; text-align: center; }
+  .tirana-category-icon { width: 29px; height: 29px; border-radius: 6px; }
+  .tirana-category-icon svg { width: 17px; height: 17px; }
+  .tirana-categories strong { font-size: 11px; white-space: nowrap; }
+  .tirana-categories small, .tirana-category-arrow { display: none; }
+  .tirana-section-heading { gap: 4px; }
+  .tirana-section-heading h2 { font-size: clamp(27px, 7vw, 38px); }
+  .tirana-times { gap: 1px; padding: 2px; }
+  .tirana-times button { padding: 4px 5px; gap: 3px; font-size: 11px; }
+  .tirana-times svg { width: 12px; }
+  .tirana-card-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .tirana-card-image { height: clamp(112px, 33vw, 190px); }
+  .tirana-card-copy { padding: 8px; }
+  .tirana-card h3 { font-size: 23px; }
+  .tirana-card p { font-size: 11px; }
+  .tirana-card-meta { font-size: 10px; }
+  .tirana-card-tag { top: 6px; left: 6px; font-size: 9px; }
+  .tirana-place-layout, .tirana-day-layout { grid-template-columns: minmax(0,1fr); gap: 10px; }
+  .tirana-map-canvas { height: 175px; }
+}
+
+.tirana-personalize { min-width: 0; margin: 0 0 24px; overflow-anchor: none; }
+.tirana-recommendations { overflow-anchor: none; }
+.tirana-personalize > h2 { margin: 0 0 10px; font: 400 clamp(29px, 3.1vw, 43px)/1 var(--serif); }
+.tirana-edit-profile .tirana-personalize { margin: 10px 0 16px; padding: 12px; border: 1px solid var(--city-line); border-radius: 12px; background: #fcfbf7; }
+.tirana-edit-profile .tirana-personalize > h2 { font-size: 26px; }
+.tirana-moods { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 11px; padding: 4px; margin: -4px; }
+.tirana-mood { position: relative; isolation: isolate; display: flex; align-items: end; min-width: 0; aspect-ratio: 1.65; min-height: 102px; overflow: hidden; padding: 12px; border: 0; border-radius: 11px; background: #304c40; color: #fff8eb; text-align: left; }
+.tirana-mood img, .tirana-mood::before, .tirana-mood::after { position: absolute; inset: 0; width: 100%; height: 100%; }
+.tirana-mood img { z-index: -2; object-fit: cover; transition: transform 160ms ease-out; }
+.tirana-mood::before { content: ''; z-index: -1; background: linear-gradient(0deg, #151c15eb, #18251e36 62%, #17281c06); }
+.tirana-mood::after { content: ''; pointer-events: none; border-radius: inherit; border: 2px solid #f6d5a7; box-shadow: inset 0 0 0 4px #244234, inset 0 -48px 35px -25px #244234; opacity: 0; transition: opacity 160ms ease-out; }
+.tirana-mood[aria-pressed='true']::after { opacity: 1; }
+.tirana-mood[aria-pressed='true'] img { transform: scale(1.055); }
+.tirana-mood[aria-pressed='true'] span { color: #ffe4b8; }
+.tirana-mood span { position: relative; z-index: 1; font: 400 clamp(20px, 2.15vw, 31px)/1 var(--serif); text-shadow: 0 1px 3px #121812; }
+.tirana-mood:focus-visible { outline: 2px solid #a26732; outline-offset: 2px; }
+.mood-match img { object-position: 50% 54%; }
+.mood-culture img { object-position: 49% 57%; }
+.tirana-profile-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 11px; }
+.tirana-context { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.tirana-context-control { position: relative; }
+.tirana-context-trigger, .tirana-describe-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 39px; padding: 0 9px; border: 1px solid var(--city-line); border-radius: 9px; background: #fcfbf7; color: #2c503e; font-size: 13px; font-weight: 750; white-space: nowrap; }
+.tirana-context-trigger:hover, .tirana-context-trigger[aria-expanded='true'], .tirana-describe-toggle:hover { background: #e8efe5; }
+.tirana-context-popover { position: absolute; top: calc(100% + 4px); z-index: 5; display: grid; gap: 2px; min-width: max(100%, 114px); padding: 5px; border: 1px solid #a9b5a7; border-radius: 9px; background: #fcfbf7; box-shadow: 0 5px 16px #243a3023; }
+.tirana-context-control:last-child .tirana-context-popover { right: 0; }
+.tirana-context-popover button { padding: 5px 8px; min-height: 34px; border: 1px solid transparent; border-radius: 6px; background: transparent; text-align: left; color: var(--city-green); font-size: 13px; white-space: nowrap; }
+.tirana-context-popover button:hover, .tirana-context-popover button[aria-pressed='true'] { background: #e8efe5; }
+.tirana-context-popover button[aria-disabled='true'] { opacity: .5; }
+.tirana-stepper { display: flex; align-items: center; justify-content: space-between; gap: 5px; font-variant-numeric: tabular-nums; }
+.tirana-stepper button { display: grid; place-items: center; border-color: var(--city-line); }
+.tirana-date-choice { display: flex; flex-wrap: wrap; gap: 3px; }
+.tirana-build { min-height: 42px; justify-content: center; padding-inline: 15px; }
+.tirana-advanced { display: flex; flex-wrap: wrap; align-items: start; gap: 4px 15px; margin-top: 5px; }
+.tirana-advanced .tirana-more[open] { flex-basis: 100%; }
+.tirana-advanced .tirana-more > summary { display: flex; list-style: none; align-items: center; gap: 5px; }
+.tirana-advanced .tirana-more > summary::-webkit-details-marker { display: none; }
+.tirana-advanced .tirana-more[open] > summary svg:last-child { transform: rotate(180deg); }
+.tirana-describe-toggle { min-height: 35px; padding-inline: 3px; border: 0; background: transparent; }
+.tirana-mood-credits { margin: 6px 0; font-size: 11px; color: var(--city-muted); }
+.tirana-mood-credits ul { margin: 3px 0; padding-left: 18px; }
+.tirana-plan-context { color: #28573f; font-size: 13px; font-weight: 700; }
+.tirana-profile-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr)); gap: 9px; }
+.tirana-profile-fields > div, .tirana-profile-fields label { min-width: 0; display: grid; gap: 4px; font-size: 12px; font-weight: 700; }
+.tirana-profile-fields input, .tirana-profile-fields select, .tirana-ai-input input, .tirana-date-choice input, .tirana-lock input[type='time'] { min-width: 0; width: 100%; min-height: 36px; border: 1px solid #a9b5a7; border-radius: 7px; padding: 4px 7px; color: var(--city-ink, #243a30); background: #fffefa; font: inherit; }
+.tirana-personalize fieldset { margin: 10px 0 0; padding: 0; border: 0; min-width: 0; }
+.tirana-personalize legend { margin-bottom: 4px; font-size: 12px; font-weight: 700; }
+.tirana-interest-list { display: flex; flex-wrap: wrap; gap: 4px; }
+.tirana-interest-list button { min-height: 32px; border: 1px solid #c7cfc2; border-radius: 20px; background: #f9faf4; padding: 3px 9px; font-size: 12px; }
+.tirana-interest-list button[aria-pressed='true'] { background: #dceadd; border-color: #54735e; }
+.tirana-more > summary, .tirana-edit-profile > summary { width: fit-content; cursor: pointer; color: #28573f; font-size: 13px; font-weight: 750; padding: 9px 0; }
+.tirana-more[open] > summary { margin-bottom: 5px; }
+.tirana-ai-input { display: flex; gap: 6px; align-items: center; flex: 1 0 100%; flex-wrap: wrap; }
+.tirana-ai-input input { flex: 1 1 180px; width: auto; }
+.tirana-ai-input .tirana-profile-status { flex-basis: 100%; margin: 0; }
+.tirana-profile-status { color: #28573f; font-size: 13px; }
+.tirana-profile-status:empty { display: none; }
+.tirana-card .tirana-fit, .tirana-fit { border-left: 2px solid #87a48d; padding-left: 7px; color: #315b44; }
+.tirana-fit strong { display: block; }
+.tirana-day-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 10px 0 15px; }
+.tirana-day-actions span, .tirana-crowd, .tirana-routes-credit { color: var(--city-muted); font-size: 12px; }
+.tirana-itinerary { background: #fcfbf6; border: 1px solid var(--city-line); border-radius: 13px; padding: 15px; margin-bottom: 13px; }
+.tirana-itinerary h2, .tirana-saved-title { margin: 0 0 10px; font: 400 28px/1 var(--serif); }
+.tirana-itinerary p { margin: 5px 0; font-size: 13px; line-height: 1.45; }
+.tirana-timeline, .tirana-conflicts { margin: 0 0 12px; padding: 0; list-style: none; }
+.tirana-timeline li, .tirana-conflicts li { padding: 9px 0; border-bottom: 1px solid var(--city-line); }
+.tirana-timeline .tirana-stop-time { color: #28573f; font-size: 12px; font-weight: 800; }
+.tirana-plan-note { color: #654c26; }
+.tirana-stop-actions, .tirana-lock { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; margin-top: 7px; font-size: 12px; }
+.tirana-stop-actions a, .tirana-routes-credit a, .tirana-crowd a { color: #28573f; font-weight: 700; }
+.tirana-lock label { display: inline-flex; gap: 5px; align-items: center; }
+.tirana-lock input[type='time'] { width: 110px; }
+.tirana-plan-total { padding-top: 5px; }
+@media (max-width: 740px) {
+  .tirana-moods { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: clamp(118px, 39vw, 170px); gap: 8px; overflow-x: auto; overscroll-behavior-inline: contain; scroll-snap-type: x proximity; scroll-padding-inline: 4px; scrollbar-width: thin; }
+  .tirana-mood { scroll-snap-align: start; min-height: 101px; padding: 10px; }
+}
+@media (max-width: 480px) {
+  .tirana-personalize { margin-bottom: 18px; }
+  .tirana-profile-toolbar { flex-wrap: wrap; }
+  .tirana-context-trigger { min-height: 42px; padding-inline: 7px; }
+  .tirana-build { width: 100%; }
+  .tirana-profile-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tirana-mood img, .tirana-mood::after { transition: none; }
+  .tirana-mood[aria-pressed='true'] img { transform: none; }
+  .tirana-moods { scroll-snap-type: none; }
+}
